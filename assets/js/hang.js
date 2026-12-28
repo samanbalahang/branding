@@ -65,7 +65,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     desktopMenu.classList.add("on-scroll");
                     if (dsitelogo) {
                         if (headerImage) {
-                            headerImage.setAttribute("src", `${siteurl}/wp-content/images/logo_black.png`);
+                            headerImage.setAttribute("src", `assets/images/logo_black.png`);
                         }
                     }
                     if (astscrolltop) {
@@ -99,7 +99,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 if (window.scrollY > 50) {
                     mobilemenu.classList.add("on-scroll");
                     if (msitelogo) {
-                        msitelogo.setAttribute("src", `${siteurl}/wp-content/images/logo_black.png`);
+                        msitelogo.setAttribute("src", `assets/images/logo_black.png`);
                     }
                 } else {
                     mobilemenu.classList.remove("on-scroll");
@@ -139,7 +139,7 @@ document.addEventListener('DOMContentLoaded', () => {
             desktopMenu.classList.toggle("open");
             if (dsitelogo) {
                 if (headerImage) {
-                    headerImage.setAttribute("src", `${siteurl}/wp-content/images/logo_black.png`);
+                    headerImage.setAttribute("src", `assets/images/logo_black.png`);
                 }
             }
             if (black) {
@@ -159,10 +159,10 @@ document.addEventListener('DOMContentLoaded', () => {
             // pagination: {
             //     el: ".swiper-pagination",
             // },
-            autoplay: {
-                delay: 2500,
-                disableOnInteraction: false,
-            },
+            // autoplay: {
+            //     delay: 2500,
+            //     disableOnInteraction: false,
+            // },
         });
     }
     var mySwiperamob = document.querySelector(".mySwiperamob");
@@ -176,10 +176,10 @@ document.addEventListener('DOMContentLoaded', () => {
             //  pagination: {
             //    el: ".swiper-pagination",
             //    },
-            autoplay: {
-                delay: 2500,
-                disableOnInteraction: false,
-            },
+            // autoplay: {
+            //     delay: 2500,
+            //     disableOnInteraction: false,
+            // },
         });
     }
     var mySwipera = document.querySelector(".brandsSwiper");
@@ -195,10 +195,10 @@ document.addEventListener('DOMContentLoaded', () => {
             pagination: {
                 el: ".swiper-pagination",
             },
-            autoplay: {
-                delay: 2500,
-                disableOnInteraction: false,
-            },
+            // autoplay: {
+            //     delay: 2500,
+            //     disableOnInteraction: false,
+            // },
             breakpoints: {
                 640: {
                     slidesPerView: 2,
@@ -228,10 +228,10 @@ document.addEventListener('DOMContentLoaded', () => {
             pagination: {
                 el: ".swiper-pagination",
             },
-            autoplay: {
-                delay: 3500,
-                disableOnInteraction: false,
-            },
+            // autoplay: {
+            //     delay: 3500,
+            //     disableOnInteraction: false,
+            // },
             breakpoints: {
                 640: {
                     slidesPerView: 1,
@@ -293,10 +293,10 @@ document.addEventListener('DOMContentLoaded', () => {
             loop: true,
             spaceBetween: 10,
             loop: true,
-            autoplay: {
-                delay: 1500,
-                disableOnInteraction: false,
-            },
+            // autoplay: {
+            //     delay: 1500,
+            //     disableOnInteraction: false,
+            // },
             breakpoints: {
                 640: {
                     slidesPerView: 1,
