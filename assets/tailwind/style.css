@@ -453,7 +453,7 @@ header a {
     top: 0;
     left: 0;
     box-shadow: -2px 1px 6px #0000005e;
-    z-index: 20;
+    z-index: 900;
     height: 100vh;
     padding: 1rem;
     line-height: 2.5rem;
@@ -977,6 +977,7 @@ hr.footer-hr {
         animation: headerscroll;
         animation-duration: 1s;
         box-shadow: 0px 20px 20px 8px #00000054;
+        z-index: 900;
     }
 
     .desktop-menu.on-scroll a {
